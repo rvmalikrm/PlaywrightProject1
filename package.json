@@ -11,11 +11,12 @@
   "license": "ISC",
   "dependencies": {
     "express": "^5.2.1",
-    "module_name": "^1.0.0"
+    "module_name": "^1.0.0",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@playwright/test": "^1.61.0",
-    "@types/node": "^26.0.0"
+    "@types/node": "^26.6.11"
   },
   "type": "commonjs"
 }

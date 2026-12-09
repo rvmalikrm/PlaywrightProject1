@@ -35,6 +35,9 @@ test('Shadow DOM Automation', async ({page}) =>
 
     await page.waitForTimeout(2000);
 
+    await page.locator('body.wp-singular.page-template-default.page.page-id-1097.wp-custom-logo.wp-embed-responsive.wp-theme-hello-elementor.wp-child-theme-hello-theme-child-master.hello-elementor-default.elementor-default.elementor-kit-5.elementor-page.elementor-page-1097.e--ua-blink.e--ua-chrome.e--ua-webkit').checkbox();
+    //await page.locator("//body")
+    //await page.locator("body")
 
 
 
